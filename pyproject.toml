@@ -1,0 +1,10 @@
+[project]
+name = "python-pop"
+version = "0.1.0"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pymongo",
+    "pydantic",
+    "python-dotenv",
+]
