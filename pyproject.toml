@@ -7,4 +7,6 @@ dependencies = [
     "pymongo",
     "pydantic",
     "python-dotenv",
+    "pydantic-settings",
+    "typing-extensions"
 ]
